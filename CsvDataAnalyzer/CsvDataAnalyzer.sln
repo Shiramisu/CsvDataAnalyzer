@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11217.181 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CsvDataAnalyzer", "CsvDataAnalyzer.csproj", "{CC0BC96B-B5B1-C99B-8C53-8C680953F63F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CC0BC96B-B5B1-C99B-8C53-8C680953F63F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC0BC96B-B5B1-C99B-8C53-8C680953F63F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC0BC96B-B5B1-C99B-8C53-8C680953F63F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC0BC96B-B5B1-C99B-8C53-8C680953F63F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E7B03B73-033A-4375-ABD8-2F008B6B9830}
+	EndGlobalSection
+EndGlobal
